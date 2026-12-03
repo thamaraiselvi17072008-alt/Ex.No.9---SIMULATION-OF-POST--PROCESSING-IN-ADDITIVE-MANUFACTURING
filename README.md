@@ -47,11 +47,11 @@
 
 ## Output:
 
-<img width="1912" height="905" alt="Screenshot 2026-12-03 135233" src="https://github.com/user-attachments/assets/89f5c654-27b2-426d-b37f-a8954b12731a" />
+<img width="1917" height="906" alt="image" src="https://github.com/user-attachments/assets/e15aa51d-6f29-4035-bf92-755837cb576c" />
 
-<img width="1916" height="905" alt="Screenshot 2026-12-03 135314" src="https://github.com/user-attachments/assets/f201b49c-26f7-4147-967f-5606b633d8c4" />
+<img width="1912" height="911" alt="image" src="https://github.com/user-attachments/assets/6317ffbe-b9bc-4d4f-847f-c9e93547a7f3" />
 
-<img width="1917" height="908" alt="Screenshot 2026-12-03 135359" src="https://github.com/user-attachments/assets/34d13355-2df5-400f-bb6f-197287af4bff" />
+<img width="1917" height="906" alt="image" src="https://github.com/user-attachments/assets/2201e3b7-263c-4440-a1bb-a35fb0e1a899" />
 
 
 ### Name: THAMARAISELVI V
